@@ -14,7 +14,7 @@ toc:
 
 {% include figure.liquid loading="eager" path="assets/img/projects/sdp-minihvac-hero.png" class="img-fluid rounded z-depth-1" zoomable=true %}
 
-Mini-HVAC was my final project for a programmable digital systems course at UCAM. The idea is a small hardware-in-the-loop bench. A Simulink model simulates the temperature and humidity of a room and decides what the fan and heater should do, and an ESP32-WROVER on my desk reads a real DHT22 sensor, two potentiometers for the setpoints and a couple of buttons, and drives the actual fan and LEDs. The two sides talk over the USB serial port.
+Mini-HVAC was my final project for a programmable digital systems course at UCAM. The idea is a small **hardware-in-the-loop** bench. A **Simulink** model simulates the temperature and humidity of a room and decides what the fan and heater should do, and an **ESP32-WROVER** on my desk reads a real DHT22 sensor, two potentiometers for the setpoints and a couple of buttons, and drives the actual fan and LEDs. The two sides talk over the USB serial port.
 
 This post is about that serial link, because it ended up being the part I learned the most from. The full project (firmware, models, scripts and docs) is on GitHub at [dcamacho16/sdp-minihvac](https://github.com/dcamacho16/sdp-minihvac).
 
@@ -26,7 +26,7 @@ I spent a good while debugging this before I found out what was going on. MATLAB
 
 ## Two structs, nothing else on the wire
 
-Once the board was talking, I needed Simulink and the firmware to agree on what goes over the cable. I went with the simplest thing I could think of, which was to send C structs as raw bytes, one struct per direction.
+Once the board was talking, I needed Simulink and the firmware to agree on what goes over the cable. I went with the simplest thing I could think of, which was to send **C structs** as raw bytes, one struct per direction.
 
 ```c
 // Simulink -> ESP32 (24 bytes)
@@ -107,7 +107,7 @@ The test for the other direction used a Step block that changed `u_fan_sim` from
 
 ## One second was too slow
 
-My first FreeRTOS version sent the `EspToPc` struct once per second. That was fine for debugging, but once the real potentiometers were connected it felt laggy. I would turn a knob and the change would show up in Simulink late, or I'd miss it on the Scope.
+My first **FreeRTOS** version sent the `EspToPc` struct once per second. That was fine for debugging, but once the real potentiometers were connected it felt laggy. I would turn a knob and the change would show up in Simulink late, or I'd miss it on the Scope.
 
 In the next version I dropped the send period to 100 ms. The DHT22 can't be read that fast (it needs about two seconds between measurements, otherwise you start getting `NaN`), so I gave the sensor its own 2-second timer and let the task keep sending the latest values every 100 ms. The setpoints and buttons now update quickly while temperature and humidity refresh at the rate the sensor can handle.
 
