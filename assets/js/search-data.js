@@ -51,11 +51,11 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/blog/";
               },
-            },{id: "post-how-to-make-simulink-and-an-esp32-speak-the-same-binary-language",
+            },{id: "post-how-i-got-simulink-and-an-esp32-to-speak-the-same-binary-language",
         
-          title: "How to make Simulink and an ESP32 speak the same binary language",
+          title: "How I got Simulink and an ESP32 to speak the same binary language...",
         
-        description: "Designing a binary serial protocol between a Simulink plant model and ESP32 FreeRTOS firmware — matching C structs to Byte Pack/Unpack blocks and validating everything in MATLAB before the hardware is even connected.",
+        description: "Notes from building the serial link of my Mini-HVAC project, where a Simulink model and an ESP32 running FreeRTOS swap raw C structs over USB. What I checked in MATLAB first, what broke on the real board, and what I would change.",
         section: "Posts",
         handler: () => {
           
