@@ -7,16 +7,16 @@ first_name: Daniel
 middle_name:
 last_name: Camacho
 contact_note: >
-  Feel free to reach out via email or LinkedIn — I'm always open to interesting conversations
-  about telecommunications, data engineering, or technology in general.
+  Feel free to reach out on LinkedIn. I'm always open to interesting conversations
+  about embedded systems, signal processing, or technology in general.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Personal website of Daniel Camacho — Telecommunications Engineering student at UCAM
+  Personal website of Daniel Camacho, Telecommunications Engineering student at UCAM
   with professional experience in data analytics, ETL pipelines, and systems integration.
 footer_text: >
   Built with <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> and the
   <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted on <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: daniel-camacho, telecommunications-engineering, ucam, data-analytics, etl, python, sql, power-bi, portfolio
+keywords: daniel-camacho, telecommunications-engineering, ucam, embedded-systems, dsp, signal-processing, matlab, simulink, esp32, freertos, c, data-analytics, etl, python, sql, power-bi, portfolio
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: favicon.svg # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -96,7 +96,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: Daniel Camacho # blog_name will be displayed in your blog page
-blog_description: Notes on embedded systems, control and data
+blog_description: Notes on embedded systems, DSP and the things I build
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
@@ -275,7 +275,7 @@ jekyll-archives:
   books:
     enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
 
-display_tags: ["embedded", "simulink", "esp32", "freertos", "dsp"] # these tags will be displayed on the front page of your blog
+display_tags: ["embedded", "esp32", "freertos", "simulink", "matlab", "dsp"] # these tags will be displayed on the front page of your blog
 display_categories: ["engineering"] # these categories will be displayed on the front page of your blog
 
 # -----------------------------------------------------------------------------
