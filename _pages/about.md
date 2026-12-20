@@ -6,7 +6,7 @@ subtitle: Telecommunications Engineering student at <a href='https://www.ucam.ed
 
 profile:
   align: right
-  image: prof_pic.jpeg
+  image: daniel_camacho.jpeg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>📍 Murcia, Spain</p>
