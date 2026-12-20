@@ -32,26 +32,12 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "cv",
-          description: "Daniel Camacho — Telecommunications Engineering · Data Analyst · Murcia, Spain.",
+          description: "Telecommunications Engineering student at UCAM · Murcia, Spain",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "dropdown-bookshelf",
-              title: "bookshelf",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "/books/";
-              },
-            },{id: "dropdown-blog",
-              title: "blog",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "/blog/";
-              },
-            },{id: "post-changing-my-voice-by-changing-the-sample-rate-i-d-4-5",
+        },{id: "post-changing-my-voice-by-changing-the-sample-rate-i-d-4-5",
         
           title: "Changing my voice by changing the sample rate (I/D = 4/5)",
         
@@ -73,12 +59,7 @@ ninja.data = [{
             window.location.href = "/blog/2026/simulink-esp32-binary-serial-protocol/";
           
         },
-      },{id: "books-the-godfather",
-          title: 'The Godfather',
-          description: "",
-          section: "Books",handler: () => {
-              window.location.href = "/books/the_godfather/";
-            },},{id: "projects-more-projects-coming-soon",
+      },{id: "projects-more-projects-coming-soon",
           title: 'More Projects Coming Soon',
           description: "Additional projects spanning data engineering, interactive dashboards, and academic research are currently being documented and will be published here soon.",
           section: "Projects",handler: () => {
@@ -89,13 +70,6 @@ ninja.data = [{
           section: "Projects",handler: () => {
               window.location.href = "/projects/sdp-minihvac/";
             },},{
-        id: 'social-email',
-        title: 'email',
-        section: 'Socials',
-        handler: () => {
-          window.open("mailto:%63%61%6D%61%63%68%6F.%64%61%6E%69%65%6C%31%31@%67%6D%61%69%6C.%63%6F%6D", "_blank");
-        },
-      },{
         id: 'social-github',
         title: 'GitHub',
         section: 'Socials',
