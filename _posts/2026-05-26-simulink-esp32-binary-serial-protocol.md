@@ -89,7 +89,7 @@ The comparison returned 1. What I liked about this screenshot is that you can re
 
 For the other direction, a second script prints a 32-byte `EspToPc` packet that I pasted into a Constant block feeding `RX_From_ESP32`. The Scope showed the original values coming back out (25, 50, 27, 45 and the 0/1 flags).
 
-{% include figure.liquid path="assets/img/blog/simulink-esp32-binary-serial-protocol/rx-unpack-scope.png" class="img-fluid rounded z-depth-1" zoomable=true caption="RX test without hardware. A constant 32-byte packet goes into RX_From_ESP32 and the unpacked values land where they should." %}
+{% include figure.liquid path="assets/img/blog/simulink-esp32-binary-serial-protocol/rx-unpack-scope.png" class="img-fluid rounded z-depth-1 d-block mx-auto" max-width="420px" zoomable=true caption="RX test without hardware. A constant 32-byte packet goes into RX_From_ESP32 and the unpacked values land where they should." %}
 
 This didn't mean nothing could go wrong on the hardware, but it did mean that if something broke later, I could rule out the packing.
 
@@ -103,7 +103,7 @@ Mixing those prints with the binary stream caused two problems. In the Arduino S
 
 The test for the other direction used a Step block that changed `u_fan_sim` from 0 to 1 at 10 seconds. With Simulation Pacing at 1x, ten seconds of simulation took about ten real seconds, and the motor and the LED on the PWM pin came on right when the step happened.
 
-{% include figure.liquid path="assets/img/blog/simulink-esp32-binary-serial-protocol/motor-led-step-test.jpg" class="img-fluid rounded z-depth-1" zoomable=true caption="Step test from Simulink. Once u_fan_sim goes to 1, the firmware sets the PWM to 100% and the LED on the motor driver lights up." %}
+{% include figure.liquid path="assets/img/blog/simulink-esp32-binary-serial-protocol/motor-led-step-test.jpg" class="img-fluid rounded z-depth-1 d-block mx-auto" max-width="380px" zoomable=true caption="Step test from Simulink. Once u_fan_sim goes to 1, the firmware sets the PWM to 100% and the LED on the motor driver lights up." %}
 
 ## One second was too slow
 
