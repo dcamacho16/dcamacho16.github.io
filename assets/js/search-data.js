@@ -51,7 +51,18 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/blog/";
               },
-            },{id: "post-how-i-got-simulink-and-an-esp32-to-speak-the-same-binary-language",
+            },{id: "post-changing-my-voice-by-changing-the-sample-rate-i-d-4-5",
+        
+          title: "Changing my voice by changing the sample rate (I/D = 4/5)",
+        
+        description: "A quick look at a voice changer a classmate and I built in MATLAB for an applied DSP course. Polyphase resampling shifts the pitch, and WSOLA pulls pitch and speed apart.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/voice-changer-resampling/";
+          
+        },
+      },{id: "post-how-i-got-simulink-and-an-esp32-to-speak-the-same-binary-language",
         
           title: "How I got Simulink and an ESP32 to speak the same binary language...",
         
