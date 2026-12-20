@@ -1,4 +1,5 @@
 ---
+published: false # al-folio template page, hidden from the site (2026-12-20)
 layout: book-review
 title: The Godfather
 author: Mario Puzo
