@@ -37,7 +37,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-changing-my-voice-by-changing-the-sample-rate-i-d-4-5",
+        },{id: "post-how-i-hardened-my-server-before-hermes-1-0-shipped-and-what-the-release-made-me-rethink",
+        
+          title: "How I hardened my server before Hermes 1.0 shipped, and what the release...",
+        
+        description: "Part 1 of a series on self-hosting Hermes Agent on a VPS. How I locked down an Ubuntu 24.04 LTS server (SSH keys, firewalls, fail2ban) before installing the agent, and what the Hermes 1.0 release and three pre-1.0 security fixes made me rethink.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/hermes-server-hardening/";
+          
+        },
+      },{id: "post-changing-my-voice-by-changing-the-sample-rate-i-d-4-5",
         
           title: "Changing my voice by changing the sample rate (I/D = 4/5)",
         
