@@ -41,7 +41,7 @@ ninja.data = [{
         
           title: "How I hardened my server before Hermes 1.0 shipped, and what the release...",
         
-        description: "Part 1 of a series on self-hosting Hermes Agent on a VPS. How I locked down an Ubuntu 24.04 LTS server (SSH keys, firewalls, fail2ban) before installing the agent, and what the Hermes 1.0 release and three pre-1.0 security fixes made me rethink.",
+        description: "Part 1 of a series on self-hosting Hermes Agent on a VPS. How I hardened an Ubuntu 24.04 LTS server (SSH keys, firewalls, fail2ban) before installing the agent, and what the Hermes 1.0 release and three pre-1.0 security fixes made me rethink.",
         section: "Posts",
         handler: () => {
           
