@@ -32,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "cv",
-          description: "Telecommunications Engineering student at UCAM · Murcia, Spain",
+          description: "Telecommunications Engineering student at UCAM in Murcia, Spain",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
