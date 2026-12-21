@@ -27,7 +27,7 @@ Hi, I'm Daniel, a fourth-year Telecommunications Engineering student at the [Uni
 
 Two recent ones are an ESP32 running FreeRTOS that talks to a Simulink model over a serial link, and a voice changer in MATLAB built on our own polyphase resampler. Lately I've also been learning about large language models and how to run open-source agents myself, starting with a series on hardening a VPS to run Hermes Agent. I write about these projects on the [blog](/blog/), and the code for most of them is on [GitHub](https://github.com/dcamacho16).
 
-Before telecom, I did a double major in **Mathematics and Physics** at Simpson College in Iowa and worked as a data analyst for companies in the US and Spain, building ETL pipelines and Power BI dashboards for retail, energy and real estate. I'm still figuring out where the degree will take me, and this site is where I keep track of what I build along the way.
+Before telecom, I did a double major in **Mathematics and Physics** at Simpson College in Iowa and worked as a data analyst for companies in the US and Spain, building ETL pipelines and Power BI dashboards for retail, energy and facility management. I'm still figuring out where the degree will take me, and this site is where I keep track of what I build along the way.
 
 I work in English and Spanish every day, and lately I've been focusing on strengthening my French, both for personal and professional use. Outside of engineering I like traveling, and I've picked up padel, which is really popular here in Murcia.
 
