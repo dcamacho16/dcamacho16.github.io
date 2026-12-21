@@ -1,8 +1,8 @@
 ---
 layout: post
 title: "How I hardened my server before Hermes 1.0 shipped, and what the release made me rethink"
-date: 2026-12-20 21:00:00 +0100
-description: Part 1 of a series on self-hosting Hermes Agent on a VPS. How I locked down an Ubuntu 24.04 LTS server (SSH keys, firewalls, fail2ban) before installing the agent, and what the Hermes 1.0 release and three pre-1.0 security fixes made me rethink.
+date: 2026-12-21 12:00:00 +0100
+description: Part 1 of a series on self-hosting Hermes Agent on a VPS. How I hardened an Ubuntu 24.04 LTS server (SSH keys, firewalls, fail2ban) before installing the agent, and what the Hermes 1.0 release and three pre-1.0 security fixes made me rethink.
 tags: self-hosting security linux ssh docker hermes-agent
 categories: engineering
 giscus_comments: false
@@ -105,7 +105,7 @@ So the rule changed. A snapshot is not an archive. It's something I take right b
 
 ## Updates and a reboot
 
-With SSH locked down, I installed the pending updates and a new kernel, rebooted, and confirmed every setting survived the reboot.
+With the SSH settings in place, I installed the pending updates and a new kernel, rebooted, and confirmed every setting survived the reboot.
 
 ## What 1.0 made me rethink
 
@@ -148,7 +148,7 @@ A program has the powers of the user that runs it. If the agent shares a home fo
 
 So I'm considering a split: an admin user with sudo, and an agent user without it. I haven't decided yet. Even if I do it, it doesn't protect the agent's own API keys. Spending limits, API keys with only the permissions they need and rotation stay necessary.
 
-The same logic applies inside Hermes. Each profile has its own config and keys, but the docs are clear that agents are not sandboxes. Two profiles under the same Linux user can reach each other's files. A web-reading agent and anything that controls my home, like Home Assistant will never share a user.
+The same logic applies inside Hermes. Each profile has its own config and keys, but the docs are clear that agents are not sandboxes. Two profiles under the same Linux user can reach each other's files. A web-reading agent and anything that controls my home, like Home Assistant, will never share a user.
 
 Part 2 is the install, and that decision.
 
