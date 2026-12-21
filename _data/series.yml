@@ -1,0 +1,8 @@
+# Blog post series. A post joins one with `series: <key>` and `part: <n>` in its front matter.
+# `parts` is the number of planned parts; parts not published yet show as "Coming soon".
+hermes-vps:
+  title: Self-hosting Hermes Agent on a VPS
+  parts: 5
+voice-changer:
+  title: A voice changer in MATLAB
+  parts: 2

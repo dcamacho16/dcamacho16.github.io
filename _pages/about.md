@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Telecommunications Engineering student at <a href='https://www.ucam.edu/' target='_blank'>UCAM</a> · Murcia, Spain
+subtitle: Telecommunications Engineering student at <a href='https://www.ucam.edu/' target='_blank'>UCAM</a> in Murcia, Spain
 
 profile:
   align: right

@@ -29,7 +29,7 @@ layout: default
         <i class="fa-solid fa-calendar fa-sm"></i> {{ year }}
       {% endif %}
       {% if tags != '' %}
-        &nbsp; &middot; &nbsp;
+        &nbsp; | &nbsp;
         {% for tag in page.tags %}
           {% if url_beginning == '/blog/' %}
             <a href="{{ tag | slugify | prepend: '/blog/tag/' | relative_url }}"> <i class="fa-solid fa-hashtag fa-sm"></i> {{ tag }}</a>
@@ -43,7 +43,7 @@ layout: default
       {% endif %}
 
       {% if categories != '' %}
-        &nbsp; &middot; &nbsp;
+        &nbsp; | &nbsp;
         {% for category in page.categories %}
           {% if url_beginning == '/blog/' %}
             <a href="{{ category | slugify | prepend: '/blog/category/' | relative_url }}"> <i class="fa-solid fa-tag fa-sm"></i> {{ category -}}</a>
@@ -59,6 +59,7 @@ layout: default
   </header>
 
   <article class="post-content">
+    {% include series.liquid position="top" %}
     {% if page.toc and page.toc.beginning %}
       <div id="table-of-contents">
         {% toc %}
@@ -68,6 +69,7 @@ layout: default
     <div id="markdown-content">
       {{ content }}
     </div>
+    {% include series.liquid position="bottom" %}
   </article>
 
   {% if page.citation %}

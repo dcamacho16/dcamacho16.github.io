@@ -7,11 +7,11 @@ tags: self-hosting security linux ssh docker hermes-agent
 categories: engineering
 giscus_comments: false
 related_posts: false
+series: hermes-vps
+part: 1
 toc:
   beginning: true
 ---
-
-_Part 1 of a series on self-hosting Hermes Agent on a VPS._
 
 A few weeks ago my feeds were full of AI agents. Grok, OpenAI's Dots, Claude Duet and Meta's Muse had all launched one, and I wanted to try them. At the time, the only one I could actually use from Spain was Grok.
 

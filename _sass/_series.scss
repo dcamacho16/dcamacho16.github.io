@@ -1,0 +1,37 @@
+// Box and navigation for blog post series (see _includes/series.liquid)
+.series-box {
+  border: 1px solid var(--global-divider-color);
+  border-left: 3px solid var(--global-theme-color);
+  border-radius: 6px;
+  padding: 0.9rem 1.2rem 0.4rem;
+  margin-bottom: 1.5rem;
+
+  .series-label {
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+  }
+
+  .series-list {
+    margin-bottom: 0.5rem;
+    padding-left: 1.3rem;
+  }
+}
+
+.series-soon {
+  color: var(--global-text-color-light);
+  font-style: italic;
+}
+
+.series-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  border-top: 1px solid var(--global-divider-color);
+  padding-top: 1rem;
+  margin-top: 2rem;
+
+  .series-nav-next {
+    text-align: right;
+    margin-left: auto;
+  }
+}

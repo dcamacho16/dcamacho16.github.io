@@ -1,0 +1,42 @@
+{% if page.series and site.data.series[page.series] %}
+  {% assign series = site.data.series[page.series] %}
+  {% assign series_posts = site.posts | where: 'series', page.series %}
+  {% if include.position == 'top' %}
+    <nav class="series-box" aria-label="Series">
+      <p class="series-label">Part {{ page.part }} of {{ series.parts }}: {{ series.title }}</p>
+      <ol class="series-list">
+        {% for i in (1..series.parts) %}
+          {% assign part_post = series_posts | where: 'part', i | first %}
+          <li>
+            {% if part_post == null %}
+              <span class="series-soon">Coming soon</span>
+            {% elsif part_post.url == page.url %}
+              <strong>{{ part_post.title }}</strong>
+            {% else %}
+              <a href="{{ part_post.url | relative_url }}">{{ part_post.title }}</a>
+            {% endif %}
+          </li>
+        {% endfor %}
+      </ol>
+    </nav>
+  {% else %}
+    {% assign prev_part = page.part | minus: 1 %}
+    {% assign next_part = page.part | plus: 1 %}
+    {% assign prev_post = series_posts | where: 'part', prev_part | first %}
+    {% assign next_post = series_posts | where: 'part', next_part | first %}
+    <nav class="series-nav" aria-label="Series navigation">
+      <div class="series-nav-prev">
+        {% if prev_post %}
+          <a href="{{ prev_post.url | relative_url }}">&larr; Part {{ prev_part }}: {{ prev_post.title }}</a>
+        {% endif %}
+      </div>
+      <div class="series-nav-next">
+        {% if next_post %}
+          <a href="{{ next_post.url | relative_url }}">Part {{ next_part }}: {{ next_post.title }} &rarr;</a>
+        {% elsif page.part < series.parts %}
+          <span class="series-soon">Part {{ next_part }} is coming soon</span>
+        {% endif %}
+      </div>
+    </nav>
+  {% endif %}
+{% endif %}

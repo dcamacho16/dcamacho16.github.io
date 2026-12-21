@@ -7,6 +7,8 @@ tags: dsp matlab audio resampling signal-processing
 categories: engineering
 giscus_comments: false
 related_posts: false
+series: voice-changer
+part: 1
 thumbnail: assets/img/blog/voice-changer-resampling/app-spectrograms-4-5.png
 ---
 
