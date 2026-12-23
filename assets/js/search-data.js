@@ -37,7 +37,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-how-i-hardened-my-server-before-hermes-1-0-shipped-and-what-the-release-made-me-rethink",
+        },{id: "post-finishing-the-voice-changer-20x-fewer-multiplications-and-still-slower",
+        
+          title: "Finishing the voice changer: 20x fewer multiplications, and still slower",
+        
+        description: "How the voice changer I worked on in MATLAB works inside. Polyphase resampling, FIR low-pass filter design and WSOLA, how we checked it against upfirdn, and why 20 times fewer multiplications still ran slower.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/voice-changer-part-2/";
+          
+        },
+      },{id: "post-how-i-hardened-my-server-before-hermes-1-0-shipped-and-what-the-release-made-me-rethink",
         
           title: "How I hardened my server before Hermes 1.0 shipped, and what the release...",
         
